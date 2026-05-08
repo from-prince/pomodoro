@@ -1,0 +1,8 @@
+{
+  "work_time": 60,
+  "short_break": 300,
+  "long_break": 900,
+  "pomodoro_count": 4,
+  "always_on_top": true,
+  "opacity": 0.95
+}
